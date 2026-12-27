@@ -102,3 +102,13 @@ img{max-width:100%}
   #erfahrung img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
   .sprach-badge{left:-.5rem}
 }
+
+/* --- Sélecteur de langue (2026-12-27) --- */
+.lang-switch{display:inline-flex;align-items:center}
+#language-select{height:2.5rem;max-width:8.5rem;border-radius:999px;border:1px solid rgba(99,102,241,.45);background:rgba(99,102,241,.12);color:#c7d2fe;padding:0 .7rem;font-size:.85rem;font-weight:600;cursor:pointer;outline:none}
+#language-select:hover{background:rgba(99,102,241,.22)}
+#language-select:focus-visible{outline:2px solid #818cf8;outline-offset:2px}
+#language-select option{background:#17171f;color:#f4f4f5}
+body.light #language-select{background:#eef2ff;color:#3730a3;border-color:rgba(79,70,229,.45)}
+body.light #language-select option{background:#fff;color:#17171f}
+@media (max-width:640px){#language-select{max-width:6.8rem;padding:0 .45rem;font-size:.8rem}}
